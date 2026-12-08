@@ -1,58 +1,55 @@
-# Hi, I'm Luis Güipe 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Luis Güipe — Backend Engineer" width="100%">
+</p>
 
-**Backend Engineer** · Python · PHP/Laravel · Go · Rust — Venezuela 🇻🇪 · open to remote roles
+<p align="center">
+  <a href="https://linkedin.com/in/userlg"><img src="https://img.shields.io/badge/LinkedIn-userlg-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:lguipe23@proton.me"><img src="https://img.shields.io/badge/Email-lguipe23%40proton.me-6D4AFF?style=flat-square&logo=protonmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Venezuela-Open_to_remote-a6e3a1?style=flat-square" alt="Open to remote">
+</p>
 
 I'm a Computer Engineer focused on backend: REST APIs, background services, integrations and data processing. I care about data integrity, clear logs and automated tests, and I enjoy finding the root cause of hard production problems.
 
-I'm a problem solver at heart: when something doesn't work, I learn whatever it takes to fix it. That's how I went from preparing 3D models to building the Rust services my company runs on today.
+When something doesn't work, I learn whatever it takes to fix it. That's how I went from preparing 3D models to building the Rust services my company runs on today.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-userlg-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/userlg)
-[![Email](https://img.shields.io/badge/Email-lguipe23%40proton.me-6D4AFF?logo=protonmail&logoColor=white)](mailto:lguipe23@proton.me)
+## Stack
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=py,php,go,rust,ts,laravel,fastapi,flask,django,nodejs&theme=dark&perline=10" alt="Languages and frameworks">
+  <br>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,docker,nginx,linux,aws,githubactions,tauri,vue,react,tailwind&theme=dark&perline=13" alt="Data, DevOps and front end">
+</p>
 
-## 🛠️ Stack
+REST · OpenAPI · OAuth2 (PKCE) · Google APIs · pytest · PHPUnit · Vitest · TDD · Clean Architecture · SOLID
 
-| Area | Tools |
-|---|---|
-| Languages | Python · PHP · Go · Rust · TypeScript · SQL |
-| Backend | Laravel · FastAPI · Flask · Django · Go Fiber · Node.js/Express |
-| APIs & integration | REST · OpenAPI/Swagger · OAuth2 (PKCE) · Google APIs |
-| Databases | PostgreSQL · MySQL · MongoDB · SQLite · SQL Server |
-| DevOps & cloud | AWS · Linux VPS · Hostinger · HostGator · Docker · Nginx · GitHub Actions |
-| Testing | pytest · PHPUnit · Vitest · TDD · Clean Architecture · SOLID |
-| Desktop & front end | Tauri 2 · Vue 3 · React 19 · Tailwind CSS |
+## In production
 
----
-
-## 🏭 In production
-
-Internal services I developed, deployed and maintain at Click Design. They speed up the design team's daily workflow and remove manual, error-prone steps.
+Internal services I built, deployed and maintain at **Click Design**. They remove manual, error-prone steps from the design team's daily work.
 
 | Project | What it does | Stack |
 |---|---|---|
-| **Convertify2** | Scheduled video-conversion service over an unreliable network share. I analysed 455 production runs, fixed three root causes of silent data loss, and made it verify every output before removing a source file. | Rust · FFmpeg |
-| **DiaLab** | Daily reports and case entry on Google Sheets API v4 with OAuth2 PKCE; replaced manual spreadsheet edits. | Rust · Tauri 2 · Vue 3 |
-| [**Sumsy**](https://github.com/userlg/sumsy) | Offline desktop app that streamlines case data and summaries, with charts. | Rust · Tauri 2 · Vue 3 · Pinia |
+| **Convertify2** | Video-conversion service over an unreliable network share. Analysed 455 production runs and fixed three root causes of silent data loss; every output is verified before its source is removed. | Rust · FFmpeg |
+| **DiaLab** | Daily reports and case entry on Google Sheets API v4 with OAuth2 PKCE. | Rust · Tauri 2 · Vue 3 |
+| [**Sumsy**](https://github.com/userlg/sumsy) | Offline desktop app for case data and summaries, with charts. | Rust · Tauri 2 · Vue 3 |
 | [**Captain Ginyu**](https://github.com/userlg/Captain-Ginyu) | One-click STL file organizer. 81 tests, 91% coverage. | Python · pytest |
-| [**Convertify**](https://github.com/userlg/Convertify) | First Python version of the video converter (in production since Feb 2025). | Python · FFmpeg |
+| [**Convertify**](https://github.com/userlg/Convertify) | First version of the video converter, in production since Feb 2025. | Python · FFmpeg |
 
----
-
-## ⭐ Featured projects
+## Featured projects
 
 | Project | Description | Stack |
 |---|---|---|
-| [**Mediagrab**](https://github.com/userlg/Mediagrab) | Desktop audio/video downloader on top of yt-dlp and FFmpeg, bundled as sidecars. 54 tests, 98% coverage. | Tauri 2 · Rust · React 19 |
-| **Los Marin Restaurant** | Client website with online reservations. | FastAPI · MongoDB · React 19 · Docker Compose |
-| **Groups-INH** | Real-time group chat and betting app. | Go (Fiber) · MongoDB · Vue 3 · Docker · Nginx |
+| [**Mediagrab**](https://github.com/userlg/Mediagrab) | Desktop audio/video downloader on yt-dlp and FFmpeg. 54 tests, 98% coverage. | Tauri 2 · Rust · React 19 |
+| [**Claude Adventure Mod**](https://github.com/userlg/claude-adventure-mod) | Pixel-art RPG panel for Claude Code that turns an agent's tasks into quests. | TypeScript |
+| **Los Marin Restaurant** | Client website with online reservations. | FastAPI · MongoDB · React 19 · Docker |
+| **Groups-INH** | Real-time group chat and betting app. | Go Fiber · MongoDB · Vue 3 · Nginx |
 | [**Laravel-App-CI-CD**](https://github.com/userlg/Laravel-App-CI-CD) | Laravel app with a CI/CD pipeline. | Laravel · GitHub Actions |
-| **Apex Core Toolkit** | Windows system utility rewritten from Batch to Rust, using native NT APIs. | Rust |
 | [**EchoPy**](https://github.com/userlg/EchoPy) | Real-time audio visualizer with 10+ styles. | Python · PySide6 · NumPy |
 
 <details>
-<summary>More projects</summary>
+<summary><b>More projects</b></summary>
+<br>
 
+- **Apex Core Toolkit** — Windows system utility rewritten from Batch to Rust, using native NT APIs.
 - **LuzPatria** — offline React Native (Expo) app to log power outages in Venezuela.
 - **Oriento** — desktop STL 3D viewer (Tauri · Vue 3 · BabylonJS).
 - [**Generator-Hash**](https://github.com/userlg/Generator-Hash) — password hash generator (Vue 3 · TypeScript).
@@ -63,7 +60,12 @@ Internal services I developed, deployed and maintain at Click Design. They speed
 
 </details>
 
+## Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=userlg&theme=catppuccin-mocha&hide_border=true&disable_animations=true" alt="GitHub streak" width="560">
+</p>
+
 ---
 
-🎓 Computer Engineering — UNEG, Venezuela (2023) · Cisco CCNA 1–3
-🌐 Spanish (native) · English (intermediate, B2 technical vocabulary)
+<sub>🎓 Computer Engineering — UNEG, Venezuela (2023) · Cisco CCNA 1–3 &nbsp;·&nbsp; 🌐 Spanish (native) · English (intermediate, B2 technical vocabulary)</sub>
