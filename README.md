@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Luis Güipe — Backend Engineer" width="100%">
+  <img src="assets/banner.svg" alt="Luis Güipe (Luis Guipe), Backend Engineer: Python, PHP/Laravel, Go and Rust" width="100%">
 </p>
 
 <p align="center">
@@ -8,23 +8,27 @@
   <img src="https://img.shields.io/badge/Venezuela-Open_to_remote-a6e3a1?style=flat-square" alt="Open to remote">
 </p>
 
-I'm a Computer Engineer focused on backend: REST APIs, background services, integrations and data processing. I care about data integrity, clear logs and automated tests, and I enjoy finding the root cause of hard production problems.
+I'm **Luis Güipe**, a backend engineer (Python, PHP/Laravel, Go, Rust) based in Venezuela and open to remote work. As a Computer Engineer I focus on REST APIs, background services, integrations and data processing. I care about data integrity, clear logs and automated tests, and I enjoy finding the root cause of hard production problems.
 
 When something doesn't work, I learn whatever it takes to fix it. That's how I went from preparing 3D models to building the Rust services my company runs on today.
 
-## Stack
+## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,php,go,rust,ts,laravel,fastapi,flask,django,nodejs&theme=dark&perline=10" alt="Languages and frameworks">
+  <img src="https://skillicons.dev/icons?i=py,php,go,rust,ts,laravel,fastapi,flask,django,nodejs&theme=dark&perline=10" alt="Python, PHP, Go, Rust, TypeScript, Laravel, FastAPI, Flask, Django, Node.js">
   <br>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,docker,nginx,linux,aws,githubactions,tauri,vue,react,tailwind&theme=dark&perline=13" alt="Data, DevOps and front end">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,docker,nginx,linux,aws,githubactions,tauri,vue,react,tailwind&theme=dark&perline=13" alt="PostgreSQL, MySQL, MongoDB, SQLite, Docker, Nginx, Linux, AWS, GitHub Actions, Tauri, Vue, React, Tailwind CSS">
 </p>
 
 REST · OpenAPI · OAuth2 (PKCE) · Google APIs · pytest · PHPUnit · Vitest · TDD · Clean Architecture · SOLID
 
-## In production
+## Backend services in production
 
 Internal services I built, deployed and maintain at **Click Design**. They remove manual, error-prone steps from the design team's daily work.
+
+<p align="center">
+  <img src="assets/convertify2-pipeline.svg" alt="Convertify2 pipeline by Luis Güipe: network share, Rust and FFmpeg conversion, output verification, source removal" width="100%">
+</p>
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -63,7 +67,7 @@ Internal services I built, deployed and maintain at **Click Design**. They remov
 ## Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=userlg&theme=catppuccin-mocha&hide_border=true&disable_animations=true" alt="GitHub streak" width="560">
+  <img src="https://streak-stats.demolab.com/?user=userlg&theme=catppuccin-mocha&hide_border=true&disable_animations=true" alt="Luis Güipe GitHub contribution streak" width="560">
 </p>
 
 ---
