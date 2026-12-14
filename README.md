@@ -53,7 +53,9 @@ Internal services I built, deployed and maintain at **Click Design**. They remov
 | [**Claude Adventure Mod**](https://github.com/userlg/claude-adventure-mod) | Pixel-art RPG panel for Claude Code that turns an agent's tasks into quests. | TypeScript |
 | **Groups-INH** | Real-time group chat and betting app. | Go Fiber · MongoDB · Vue 3 · Nginx |
 | [**Laravel-App-CI-CD**](https://github.com/userlg/Laravel-App-CI-CD) | Laravel app with a CI/CD pipeline. | Laravel · GitHub Actions |
-| [**EchoPy**](https://github.com/userlg/EchoPy) | Real-time audio visualizer with 10+ styles. | Python · PySide6 · NumPy |
+| [**cron**](https://github.com/userlg/cron) | Floating always-on-top stopwatch for Windows 10/11 that never steals focus. Single ~650 KB .exe. | Rust · Win32 · tiny-skia |
+| [**Generator-Hash**](https://github.com/userlg/Generator-Hash) | BCrypt password hash generator with local storage and PDF export. | Vue 3 · TypeScript · Tailwind CSS |
+| [**Pong-Python**](https://github.com/userlg/Pong-Python) | Classic Pong built with MVC and the State and Singleton patterns. | Python · Pygame · pytest |
 
 <details>
 <summary><b>More projects</b></summary>
@@ -62,7 +64,6 @@ Internal services I built, deployed and maintain at **Click Design**. They remov
 - **Apex Core Toolkit** — Windows system utility rewritten from Batch to Rust, using native NT APIs.
 - **LuzPatria** — offline React Native (Expo) app to log power outages in Venezuela.
 - **Oriento** — desktop STL 3D viewer (Tauri · Vue 3 · BabylonJS).
-- [**Generator-Hash**](https://github.com/userlg/Generator-Hash) — password hash generator (Vue 3 · TypeScript).
 - [**The-Simpsons-App**](https://github.com/userlg/The-Simpsons-App) · [**Rick-and-Morty---App**](https://github.com/userlg/Rick-and-Morty---App) — SPAs with tests (Vue / React · Vitest).
 - [**Flask-Contact-App**](https://github.com/userlg/Flask-Contact-App) — Flask + SQLAlchemy CRUD with pytest.
 - [**Node-Api-Mongodb**](https://github.com/userlg/Node-Api-Mongodb) · [**Rest-Api-Images-Nodejs-Typescript-Mongodb**](https://github.com/userlg/Rest-Api-Images-Nodejs-Typescript-Mongodb) — REST APIs with Node.js, TypeScript and MongoDB.
