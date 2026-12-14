@@ -3,6 +3,11 @@
 </p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1400&color=CBA6F7&background=00000000&center=true&vCenter=true&width=520&height=32&lines=REST+APIs+%C2%B7+background+services+%C2%B7+automation;Python+%C2%B7+PHP%2FLaravel+%C2%B7+Go+%C2%B7+Rust;Remote+backend+engineer+from+Venezuela" alt="REST APIs, background services and automation with Python, PHP/Laravel, Go and Rust. Remote backend engineer from Venezuela.">
+</p>
+
+<p align="center">
+  <a href="https://userlg.github.io/"><img src="https://img.shields.io/badge/Website-userlg.github.io-cba6f7?style=flat-square&logo=githubpages&logoColor=1e1e2e" alt="Website: userlg.github.io"></a>
   <a href="https://linkedin.com/in/userlg"><img src="https://img.shields.io/badge/LinkedIn-userlg-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:lguipe23@proton.me"><img src="https://img.shields.io/badge/Email-lguipe23%40proton.me-6D4AFF?style=flat-square&logo=protonmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Venezuela-Open_to_remote-a6e3a1?style=flat-square" alt="Open to remote">
@@ -12,6 +17,9 @@ I'm **Luis Güipe**, a backend engineer (Python, PHP/Laravel, Go, Rust) based in
 
 When something doesn't work, I learn whatever it takes to fix it. That's how I went from preparing 3D models to building the Rust services my company runs on today.
 
+- 🔧 **Maintaining:** Convertify2 and DiaLab, backend services in production at Click Design
+- 🚀 **Building:** [Claude Adventure Mod](https://github.com/userlg/claude-adventure-mod), an open-source plugin for AI coding agents
+
 ## Tech stack
 
 <p>
@@ -20,7 +28,7 @@ When something doesn't work, I learn whatever it takes to fix it. That's how I w
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,docker,nginx,linux,aws,githubactions,tauri,vue,react,tailwind&theme=dark&perline=13" alt="PostgreSQL, MySQL, MongoDB, SQLite, Docker, Nginx, Linux, AWS, GitHub Actions, Tauri, Vue, React, Tailwind CSS">
 </p>
 
-REST · OpenAPI · OAuth2 (PKCE) · Google APIs · pytest · PHPUnit · Vitest · TDD · Clean Architecture · SOLID
+I use **Python** and **PHP/Laravel** for REST APIs and automation, **Rust** for services that must not lose data, and **Go** for concurrent, real-time backends. Day to day: REST · OpenAPI · OAuth2 (PKCE) · Google APIs · pytest · PHPUnit · Vitest · TDD · CI/CD · Clean Architecture · SOLID.
 
 ## Backend services in production
 
