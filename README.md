@@ -50,6 +50,7 @@ Internal services I built, deployed and maintain at **Click Design**. They remov
 | Project | Description | Stack |
 |---|---|---|
 | [**Mediagrab**](https://github.com/userlg/Mediagrab) | Desktop audio/video downloader on yt-dlp and FFmpeg. 54 tests, 98% coverage. | Tauri 2 · Rust · React 19 |
+| [**Rustilizer**](https://github.com/userlg/Rustilizer) | Music visualizer for Windows that listens to system audio over WASAPI loopback and draws 17 live styles. 70 tests, zero allocations per frame on the audio path. | Rust · egui · WASAPI · FFT |
 | [**Claude Adventure Mod**](https://github.com/userlg/claude-adventure-mod) | Pixel-art RPG panel for Claude Code that turns an agent's tasks into quests. | TypeScript |
 | **Groups-INH** | Real-time group chat and betting app. | Go Fiber · MongoDB · Vue 3 · Nginx |
 | [**Laravel-App-CI-CD**](https://github.com/userlg/Laravel-App-CI-CD) | Laravel app with a CI/CD pipeline. | Laravel · GitHub Actions |
