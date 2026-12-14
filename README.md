@@ -23,9 +23,9 @@ When something doesn't work, I learn whatever it takes to fix it. That's how I w
 ## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,php,go,rust,ts,laravel,fastapi,flask,django,nodejs&theme=dark&perline=10" alt="Python, PHP, Go, Rust, TypeScript, Laravel, FastAPI, Flask, Django, Node.js">
+  <img src="assets/stack-languages.svg" width="554" alt="Python, PHP, Go, Rust, TypeScript, Laravel, FastAPI, Flask, Django, Node.js">
   <br>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,docker,nginx,linux,aws,githubactions,tauri,vue,react,tailwind&theme=dark&perline=13" alt="PostgreSQL, MySQL, MongoDB, SQLite, Docker, Nginx, Linux, AWS, GitHub Actions, Tauri, Vue, React, Tailwind CSS">
+  <img src="assets/stack-tools.svg" width="723" alt="PostgreSQL, MySQL, MongoDB, SQLite, Docker, Nginx, Linux, AWS, GitHub Actions, Tauri, Vue, React, Tailwind CSS">
 </p>
 
 I use **Python** and **PHP/Laravel** for REST APIs and automation, **Rust** for services that must not lose data, and **Go** for concurrent, real-time backends. Day to day: REST · OpenAPI · OAuth2 (PKCE) · Google APIs · pytest · PHPUnit · Vitest · TDD · CI/CD · Clean Architecture · SOLID.
