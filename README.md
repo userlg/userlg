@@ -53,7 +53,6 @@ Internal services I built, deployed and maintain at **Click Design**. They remov
 | [**Rustilizer**](https://github.com/userlg/Rustilizer) | Music visualizer for Windows that listens to system audio over WASAPI loopback and draws 17 live styles. 70 tests, zero allocations per frame on the audio path. | Rust · egui · WASAPI · FFT |
 | [**Claude Adventure Mod**](https://github.com/userlg/claude-adventure-mod) | Pixel-art RPG panel for Claude Code that turns an agent's tasks into quests. | TypeScript |
 | **Groups-INH** | Real-time group chat and betting app. | Go Fiber · MongoDB · Vue 3 · Nginx |
-| [**Laravel-App-CI-CD**](https://github.com/userlg/Laravel-App-CI-CD) | Laravel app with a CI/CD pipeline. | Laravel · GitHub Actions |
 | [**cron**](https://github.com/userlg/cron) | Floating always-on-top stopwatch for Windows 10/11 that never steals focus. Single ~650 KB .exe. | Rust · Win32 · tiny-skia |
 | [**Generator-Hash**](https://github.com/userlg/Generator-Hash) | BCrypt password hash generator with local storage and PDF export. | Vue 3 · TypeScript · Tailwind CSS |
 | [**Pong-Python**](https://github.com/userlg/Pong-Python) | Classic Pong built with MVC and the State and Singleton patterns. | Python · Pygame · pytest |
