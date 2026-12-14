@@ -44,7 +44,6 @@ Internal services I built, deployed and maintain at **Click Design**. They remov
 | **DiaLab** | Daily reports and case entry on Google Sheets API v4 with OAuth2 PKCE. | Rust · Tauri 2 · Vue 3 |
 | [**Sumsy**](https://github.com/userlg/sumsy) | Offline desktop app for case data and summaries, with charts. | Rust · Tauri 2 · Vue 3 |
 | [**Captain Ginyu**](https://github.com/userlg/Captain-Ginyu) | One-click STL file organizer. 81 tests, 91% coverage. | Python · pytest |
-| [**Convertify**](https://github.com/userlg/Convertify) | First version of the video converter, in production since Feb 2025. | Python · FFmpeg |
 
 ## Featured projects
 
@@ -52,7 +51,6 @@ Internal services I built, deployed and maintain at **Click Design**. They remov
 |---|---|---|
 | [**Mediagrab**](https://github.com/userlg/Mediagrab) | Desktop audio/video downloader on yt-dlp and FFmpeg. 54 tests, 98% coverage. | Tauri 2 · Rust · React 19 |
 | [**Claude Adventure Mod**](https://github.com/userlg/claude-adventure-mod) | Pixel-art RPG panel for Claude Code that turns an agent's tasks into quests. | TypeScript |
-| **Los Marin Restaurant** | Client website with online reservations. | FastAPI · MongoDB · React 19 · Docker |
 | **Groups-INH** | Real-time group chat and betting app. | Go Fiber · MongoDB · Vue 3 · Nginx |
 | [**Laravel-App-CI-CD**](https://github.com/userlg/Laravel-App-CI-CD) | Laravel app with a CI/CD pipeline. | Laravel · GitHub Actions |
 | [**EchoPy**](https://github.com/userlg/EchoPy) | Real-time audio visualizer with 10+ styles. | Python · PySide6 · NumPy |
