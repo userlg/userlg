@@ -54,6 +54,7 @@ Internal services I built, deployed and maintain at **Click Design**. They remov
 | [**Claude Adventure Mod**](https://github.com/userlg/claude-adventure-mod) | Pixel-art RPG panel for Claude Code that turns an agent's tasks into quests. | TypeScript |
 | **Groups-INH** | Real-time group chat and betting app. | Go Fiber · MongoDB · Vue 3 · Nginx |
 | [**cron**](https://github.com/userlg/cron) | Floating always-on-top stopwatch for Windows 10/11 that never steals focus. Single ~650 KB .exe. | Rust · Win32 · tiny-skia |
+| [**Tagger**](https://github.com/userlg/tagger) | Floating always-on-top text label and note overlay for Windows 10/11. Never steals focus; single native .exe. | Rust · Win32 · tiny-skia |
 | [**Generator-Hash**](https://github.com/userlg/Generator-Hash) | BCrypt password hash generator with local storage and PDF export. | Vue 3 · TypeScript · Tailwind CSS |
 | [**Pong-Python**](https://github.com/userlg/Pong-Python) | Classic Pong built with MVC and the State and Singleton patterns. | Python · Pygame · pytest |
 
