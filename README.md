@@ -49,6 +49,7 @@ Internal services I built, deployed and maintain at **Click Design**. They remov
 
 | Project | Description | Stack |
 |---|---|---|
+| [**n8n Workflows**](https://github.com/userlg/n8n-reformas) | Practice prototype for a renovation company (fictional data, AI-assisted): lead triage and PDF invoice reading with Gemini, rules checked in code, retries so orders are not lost. | n8n · Gemini API · Docker |
 | [**Mediagrab**](https://github.com/userlg/Mediagrab) | Desktop audio/video downloader on yt-dlp and FFmpeg. 54 tests, 98% coverage. | Tauri 2 · Rust · React 19 |
 | [**Rustilizer**](https://github.com/userlg/Rustilizer) | Music visualizer for Windows that listens to system audio over WASAPI loopback and draws 17 live styles. 70 tests, zero allocations per frame on the audio path. | Rust · egui · WASAPI · FFT |
 | [**Claude Adventure Mod**](https://github.com/userlg/claude-adventure-mod) | Pixel-art RPG panel for Claude Code that turns an agent's tasks into quests. | TypeScript |
