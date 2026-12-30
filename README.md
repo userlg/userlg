@@ -51,7 +51,7 @@ Internal services I built, deployed and maintain at **Click Design**. They remov
 |---|---|---|
 | [**n8n Workflows**](https://github.com/userlg/n8n-reformas) | Practice prototype for a renovation company (fictional data, AI-assisted): lead triage and PDF invoice reading with Gemini, rules checked in code, retries so orders are not lost. | n8n · Gemini API · Docker |
 | [**Mediagrab**](https://github.com/userlg/Mediagrab) | Desktop audio/video downloader on yt-dlp and FFmpeg. 54 tests, 98% coverage. | Tauri 2 · Rust · React 19 |
-| [**Rustilizer**](https://github.com/userlg/Rustilizer) | Music visualizer for Windows that listens to system audio over WASAPI loopback and draws 17 live styles. 70 tests, zero allocations per frame on the audio path. | Rust · egui · WASAPI · FFT |
+| [**Rustilizer**](https://github.com/userlg/Rustilizer) | Music visualizer for Windows that listens to system audio over WASAPI loopback and draws 17 live styles. 71 tests, zero allocations per frame on the audio path. [Demo and download](https://userlg.github.io/Rustilizer/) | Rust · egui · WASAPI · FFT |
 | [**Claude Adventure Mod**](https://github.com/userlg/claude-adventure-mod) | Pixel-art RPG panel for Claude Code that turns an agent's tasks into quests. | TypeScript |
 | **Groups-INH** | Real-time group chat and betting app. | Go Fiber · MongoDB · Vue 3 · Nginx |
 | [**cron**](https://github.com/userlg/cron) | Floating always-on-top stopwatch for Windows 10/11 that never steals focus. Single ~650 KB .exe. | Rust · Win32 · tiny-skia |
